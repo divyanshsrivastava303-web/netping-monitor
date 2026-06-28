@@ -9,3 +9,4 @@ Pings websites, measures latency/response codes, and plots availability.
 
 ## Setup & Running
 Run using `streamlit run app.py`.
+
